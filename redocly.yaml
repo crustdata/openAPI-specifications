@@ -1,0 +1,13 @@
+# Lint config for crustdata-openapi-spec.yaml (`npm run validate`).
+extends:
+  - recommended
+rules:
+  # GET /batch/ and GET /watch/ are the real routes, trailing slash included.
+  no-path-trailing-slash: off
+  # /watch/{dataset}/search/{watch_id} vs /watch/{dataset}/{watch_id}/runs: the literal
+  # "search" segment decides.
+  no-ambiguous-paths: off
+  # /watch/{watch_id} (integer) and /watch/{dataset} (enum) are told apart by parameter type.
+  no-identical-paths: warn
+  nullable-type-sibling: warn
+  no-invalid-media-type-examples: warn

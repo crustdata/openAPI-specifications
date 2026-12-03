@@ -1,0 +1,17 @@
+{
+  "name": "crustdata-openapi-spec",
+  "version": "2025.11.1",
+  "private": true,
+  "description": "OpenAPI specification for the Crustdata API",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "validate": "node scripts/validate.js crustdata-openapi-spec.yaml && redocly lint crustdata-openapi-spec.yaml"
+  },
+  "dependencies": {
+    "js-yaml": "^5.5.0"
+  },
+  "devDependencies": {
+    "@redocly/cli": "^2.80.0"
+  }
+}
